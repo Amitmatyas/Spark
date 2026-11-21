@@ -1,7 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>__SITE_URL__/</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>__SITE_URL__/privacy.html</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>__SITE_URL__/terms.html</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>__SITE_URL__/accessibility.html</loc><lastmod>2026-11-02</lastmod></url>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://sparks.qd.je/</loc>
+       <lastmod>2026-11-21T19:09:06+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://sparks.qd.je/privacy.html</loc>
+       <lastmod>2026-11-21T19:09:06+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sparks.qd.je/terms.html</loc>
+       <lastmod>2026-11-21T19:09:06+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sparks.qd.je/accessibility.html</loc>
+       <lastmod>2026-11-21T19:09:06+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
 </urlset>
