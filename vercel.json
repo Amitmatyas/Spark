@@ -1,4 +1,5 @@
 {
-  "buildCommand": "sed -i \"s|__SITE_URL__|https://${VERCEL_PROJECT_PRODUCTION_URL:-$VERCEL_URL}|g\" public/index.html public/sitemap.xml public/robots.txt",
-  "outputDirectory": "public"
+  "redirects": [
+    { "source": "/:path*", "destination": "https://sparks.qd.je/:path*", "permanent": true }
+  ]
 }

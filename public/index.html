@@ -229,6 +229,9 @@ h2.title { margin: 0 0 18px; line-height: .95; font-size: clamp(44px, 6.4vw, 92p
 .car-meta { text-align: center; margin-top: 16px; min-height: 52px; }
 .car-meta b { display: block; font: 900 28px/1.1 var(--f-cap); }
 .car-meta span { color: var(--muted); font-size: 14px; }
+/* "open the site" under a website demo; keeps its space when hidden so the page does not jump */
+.car-link { margin-top: 12px; visibility: hidden; }
+.car-link.on { visibility: visible; }
 .mid-cta { display: flex; justify-content: center; margin-top: 34px; }
 
 /* ---------- contact ---------- */
@@ -414,7 +417,7 @@ html.still .rv:not(.in) { transform: none; }
     <div class="wrap">
       <a class="brand" href="#top" aria-label="SPARK, לראש העמוד"><img src="assets/spark-mark.png" alt=""><span>SPARK</span></a>
       <ul id="navLinks">
-        <li><a href="#work">הפרומו</a></li>
+        <li><a href="#work">עבודות</a></li>
         <li><a href="#services">שירותים</a></li>
         <li><a href="#pricing">מחירים</a></li>
         <li><a href="#faq">שאלות נפוצות</a></li>
@@ -454,13 +457,13 @@ html.still .rv:not(.in) { transform: none; }
       <div class="wrap">
         <div class="work-head">
           <div>
-            <p class="eyebrow">הפרומו שלנו</p>
+            <p class="eyebrow">עבודות שלנו</p>
             <h2 class="title" id="work-title"><span class="cap">ככה זה נראה</span> <span class="neon tilt">בתנועה</span></h2>
           </div>
-          <p class="lead">ערכנו אותו בדיוק כמו שנערוך את שלכם. כדאי להפעיל סאונד.</p>
+          <p class="lead">סרטונים ואתרים שעשינו ללקוחות ולעצמנו. כדאי להפעיל סאונד.</p>
         </div>
         <div class="carousel" id="carousel" tabindex="0" role="region" aria-roledescription="קרוסלה" aria-label="סרטונים"></div>
-        <div class="car-meta" aria-live="polite"><b id="carTitle"></b><span id="carTag"></span></div>
+        <div class="car-meta"><div aria-live="polite"><b id="carTitle"></b><span id="carTag"></span></div><a class="btn btn-ghost btn-sm car-link" id="carLink" href="#" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"></a></div>
         <div class="car-ui">
           <button class="icon-btn" id="prevBtn" type="button" aria-label="הסרטון הקודם"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
           <div class="dots" id="dots"></div>
@@ -695,6 +698,13 @@ html.still .rv:not(.in) { transform: none; }
    poster = תמונת תצוגה (לא חובה). פריט עם src ריק מוצג ככרטיס "הסרטון הבא שלך". */
 const VIDEOS = [
   { src: "media/spark-promo.mp4", poster: "media/spark-promo.jpg", title: "פרומו SPARK", tag: "רגעים נבחרים · תלת מימד · ניאון · סאונד" },
+  { src: "media/work/or-digital.mp4", poster: "media/work/or-digital.jpg", title: "Or Digital", tag: "פרומו לסטודיו לבניית אתרים · מוושן גרפיקס" },
+  { src: "media/work/koma.mp4", poster: "media/work/koma.jpg", title: "KOMA", tag: "פרומו לאימון מדרגות · כתוביות ואנימציה" },
+  { src: "media/work/koma-bts.mp4", poster: "media/work/koma-bts.jpg", title: "KOMA · מאחורי הקלעים", tag: "ככה בנינו את חדר המדרגות בתלת מימד" },
+  { src: "media/work/r12-chess.mp4", poster: "media/work/r12-chess.jpg", title: "שחמט", tag: "סרטון תלת מימד · ניאון · סאונד" },
+  { src: "media/work/d02-silent.mp4", poster: "media/work/d02-silent.jpg", title: "הסרט האילם", tag: "סיפור קצר בתלת מימד" },
+  { src: "media/work/d10-heist.mp4", poster: "media/work/d10-heist.jpg", title: "השוד", tag: "סיפור קצר בתלת מימד" },
+  { src: "media/work/vipshirts.mp4", poster: "media/work/vipshirts.jpg", title: "VIP SHIRTS", tag: "חנות אונליין עם פאנל ניהול · נתוני הדגמה", link: "https://vipshirts.pages.dev/", linkText: "פתחו את האתר" },
   { src: "", poster: "", title: "הסרטון שלכם", tag: "מתחילים מדוגמה קצרה, בחינם" },
 ];
 
@@ -847,6 +857,11 @@ function layout() {
 function syncMeta() {
   $("#carTitle").innerHTML = latin(VIDEOS[cur].title);
   $("#carTag").textContent = VIDEOS[cur].tag;
+  const v = VIDEOS[cur], a = $("#carLink"), on = !!v.link;
+  a.classList.toggle("on", on);
+  a.tabIndex = on ? 0 : -1;
+  a.setAttribute("aria-hidden", on ? "false" : "true");
+  if (on) { a.href = v.link; a.textContent = v.linkText || "פתחו את האתר"; } else a.removeAttribute("href");
 }
 function go(i) {
   const n = cards.length;
