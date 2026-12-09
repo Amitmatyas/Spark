@@ -343,6 +343,41 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 .faq summary::after { content: "+"; flex: none; font: 900 30px/1 var(--f-lat); color: var(--lilac); transition: transform .3s var(--ease); }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { margin: 0; padding: 0 22px 20px; color: var(--muted); max-width: 70ch; }
+/* plan comparison inside the FAQ: per-video bars and the full table */
+.cmp { display: grid; gap: 26px; padding: 4px 22px 24px; }
+.faq-list > *, .cmp > div { min-width: 0; }
+.cmp h4 { margin: 0 0 4px; font-size: 17px; font-weight: 800; color: var(--ink); }
+.cmp .sub { margin: 0 0 14px; padding: 0; font-size: 14.5px; }
+.cmp .swipe { display: none; }
+@media (max-width: 560px) { .cmp .swipe { display: block; font-size: 13px; margin-bottom: 10px; } }
+.bars { display: grid; gap: 12px; }
+.bar { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: center; }
+.bar .lbl { font-weight: 900; font-size: 18px; letter-spacing: .04em; color: #fff; }
+.bar .lbl small { display: block; font-weight: 500; font-size: 12.5px; letter-spacing: 0; color: var(--muted); }
+.track { position: relative; min-width: 0; height: 42px; border-radius: 12px; background: rgba(255, 255, 255, .04); box-shadow: inset 0 0 0 1px rgba(170, 70, 255, .14); }
+.fill { box-sizing: border-box; position: absolute; inset-block: 0; inset-inline-start: 0; width: var(--w); border-radius: 12px; background: linear-gradient(270deg, rgba(126, 48, 255, .55), rgba(182, 92, 255, .85)); display: flex; align-items: center; justify-content: flex-end; padding-inline: 12px; animation: grow 1s var(--ease) both; }
+.bar:nth-child(2) .fill { animation-delay: .08s; } .bar:nth-child(3) .fill { animation-delay: .16s; } .bar:nth-child(4) .fill { animation-delay: .24s; }
+@keyframes grow { from { width: 0; } }
+.fill .num { font-weight: 900; font-size: 19px; color: #fff; white-space: nowrap; }
+.fill .num small { font-size: 12.5px; font-weight: 500; }
+.bar.rec .fill { background: linear-gradient(270deg, #7322ec, #c07bff); box-shadow: 0 0 20px rgba(170, 70, 255, .6); }
+.bar.mon .fill { background: linear-gradient(270deg, rgba(255, 46, 126, .6), rgba(255, 120, 180, .85)); box-shadow: 0 0 18px rgba(255, 46, 126, .4); }
+.off { position: absolute; inset-block: 0; inset-inline-end: 12px; display: flex; align-items: center; font-size: 14px; font-weight: 800; color: #9dffd2; }
+.tbl-wrap { overflow-x: auto; border-radius: 18px; box-shadow: inset 0 0 0 1px var(--line); background: rgba(10, 2, 24, .45); }
+.cmp table { width: 100%; min-width: 600px; border-collapse: collapse; font-size: 14.5px; }
+.cmp th, .cmp td { padding: 12px 14px; text-align: center; border-bottom: 1px solid rgba(170, 70, 255, .14); }
+.cmp th:first-child { text-align: start; color: var(--muted); font-weight: 500; }
+.cmp thead th { font-weight: 900; font-size: 17px; letter-spacing: .04em; color: var(--ink); }
+.cmp thead th small { display: block; font-size: 12px; letter-spacing: 0; font-weight: 500; color: var(--muted); }
+.cmp tbody tr:last-child > * { border-bottom: 0; }
+.cmp .rec { background: rgba(170, 70, 255, .16); }
+.cmp th.rec { color: var(--lilac); }
+.cmp .y { color: var(--lilac); font-weight: 800; }
+.cmp .n { color: rgba(255, 255, 255, .22); }
+.cmp td.money { font-weight: 800; font-size: 16px; color: #fff; font-variant-numeric: tabular-nums; }
+.cmp td.save { color: #9dffd2; }
+@media (max-width: 560px) { .cmp table { min-width: 480px; font-size: 13px; } .cmp th, .cmp td { padding: 10px 8px; } .cmp thead th { font-size: 14px; } .cmp td.money { font-size: 14px; } .cmp tbody th { position: sticky; inset-inline-start: 0; z-index: 1; width: 104px; background: #14052b; box-shadow: -1px 0 0 rgba(170, 70, 255, .3); } .cmp thead th:first-child { position: sticky; inset-inline-start: 0; z-index: 1; background: #14052b; } .cmp { padding-inline: 14px; } .bar { grid-template-columns: 78px 1fr; } .bar .lbl { font-size: 15px; } }
+@media (prefers-reduced-motion: reduce) { .fill { animation: none; } }
 
 /* ---------- footer links ---------- */
 .legal-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
@@ -586,6 +621,43 @@ html.still .rv:not(.in) { transform: none; }
         <h2 class="title" id="faq-title"><span class="cap">כל מה ששואלים</span> <span class="neon tilt">לפני שמתחילים</span></h2>
         <div class="faq-list">
           <details><summary>כמה עולה סרטון או אתר?</summary><p>סרטון בודד (ONE) ב-40 ₪, 6 סרטונים (FLARE) ב-220 ₪, 12 סרטונים (BLAZE) ב-450 ₪, ומסלול חודשי של 20 סרטונים (NONSTOP) ב-400 ₪ לחודש. אתר או דף נחיתה מ-650 ₪. המחיר הסופי נסגר איתכם לפני שמתחילים.</p></details>
+          <details class="cmp-item"><summary>מה ההבדל בין המסלולים?</summary>
+            <div class="cmp">
+              <div>
+                <h4>כמה עולה כל סרטון</h4>
+                <p class="sub">אותו סרטון, אותה איכות. ההבדל הוא רק כמה אתם לוקחים.</p>
+                <div class="bars" role="list">
+                  <div class="bar" role="listitem"><div class="lbl">ONE<small>סרטון בודד</small></div><div class="track"><div class="fill" style="--w:100%"><span class="num">40<small> ₪</small></span></div></div></div>
+                  <div class="bar" role="listitem"><div class="lbl">FLARE<small>6 סרטונים</small></div><div class="track"><div class="fill" style="--w:91.7%"><span class="num"><small>כ-</small>37<small> ₪</small></span></div><span class="off" dir="ltr">−8%</span></div></div>
+                  <div class="bar rec" role="listitem"><div class="lbl">BLAZE<small>12 סרטונים</small></div><div class="track"><div class="fill" style="--w:93.8%"><span class="num"><small>כ-</small>38<small> ₪</small></span></div><span class="off" dir="ltr">−6%</span></div></div>
+                  <div class="bar mon" role="listitem"><div class="lbl">NONSTOP<small>20 בחודש</small></div><div class="track"><div class="fill" style="--w:50%"><span class="num">20<small> ₪</small></span></div><span class="off" dir="ltr">−50%</span></div></div>
+                </div>
+                <p class="sub" style="margin:12px 0 0">החיסכון מחושב לעומת קנייה של סרטונים בודדים ב-40 ₪.</p>
+              </div>
+              <div>
+                <h4>השוואה מלאה</h4>
+                <p class="sub swipe">← החליקו לצדדים כדי לראות את כל המסלולים</p>
+                <div class="tbl-wrap">
+                  <table>
+                    <thead><tr><th scope="col"><span class="sr">מה כלול</span></th><th scope="col">ONE<small>סרטון בודד</small></th><th scope="col">FLARE<small>6 סרטונים</small></th><th scope="col" class="rec">BLAZE<small>12 סרטונים</small></th><th scope="col">NONSTOP<small>20 בחודש</small></th></tr></thead>
+                    <tbody>
+                <tr><th scope="row">מחיר</th><td class="money">40 ₪</td><td class="money">220 ₪</td><td class="money rec">450 ₪</td><td class="money">400 ₪ לחודש</td></tr>
+                <tr><th scope="row">מחיר לסרטון</th><td class="money">40 ₪</td><td class="money">כ-37 ₪</td><td class="money rec">כ-38 ₪</td><td class="money">20 ₪</td></tr>
+                <tr><th scope="row">חיסכון לעומת סרטונים בודדים</th><td class="money save"><span class="n">—</span></td><td class="money save">20 ₪</td><td class="money save rec">30 ₪</td><td class="money save">400 ₪ בחודש</td></tr>
+                <tr><th scope="row">כתוביות, תנועה ופתיח</th><td><span class="y">✓</span></td><td><span class="y">✓</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+                <tr><th scope="row">סגנון אחיד לכל הסדרה</th><td><span class="n">—</span></td><td><span class="y">✓</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+                <tr><th scope="row">מסגרת ממותגת קבועה</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+                <tr><th scope="row">סאונד ומוזיקת רקע מותאמים</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+                <tr><th scope="row">אלמנטים בתלת מימד</th><td>ללא הגבלה</td><td>ללא הגבלה</td><td class="rec"><span class="y">רמה מתקדמת</span></td><td><span class="y">רמה מתקדמת</span></td></tr>
+                <tr><th scope="row">סבבי תיקונים לכל סרטון</th><td>1</td><td>1</td><td class="rec"><span class="y">5</span></td><td><span class="y">5</span></td></tr>
+                <tr><th scope="row">עדיפות בתור העריכה</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="n">—</span></td><td><span class="y">✓</span></td></tr>
+                <tr><th scope="row">שיחת תכנון חודשית</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="n">—</span></td><td><span class="y">✓</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </details>
           <details><summary>מה זאת הדוגמה החינמית?</summary><p>סרטון קצר מאוד מהחומרים שלכם, עם סימן מים, כדי שתראו את הסגנון לפני שמשלמים. אהבתם? ממשיכים. לא? לא שילמתם כלום.</p></details>
           <details><summary>איך משלמים?</summary><p>בביט או בפייבוקס, רק אחרי שראיתם את הדוגמה. אפשר מקדמה ואת היתרה בהמשך, או הכול מראש.</p></details>
           <details><summary>כמה זמן זה לוקח?</summary><p>עד 7 ימי עסקים, ולפעמים הרבה פחות. יש לכם תאריך יעד? ספרו לנו כבר בהודעה הראשונה.</p></details>
