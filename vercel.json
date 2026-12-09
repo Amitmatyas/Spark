@@ -1,5 +1,6 @@
 {
   "redirects": [
+    { "source": "/", "destination": "https://sparks.qd.je/", "permanent": true },
     { "source": "/:path*", "destination": "https://sparks.qd.je/:path*", "permanent": true }
   ]
 }
