@@ -6,7 +6,7 @@
 <title>הצעת מחיר SPARK ל־VIP SHIRTS</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="הצעת מחיר לשיווק בסרטונים קצרים עבור VIP SHIRTS">
+<meta name="description" content="הצעת מחיר לסרטונים עבור VIP SHIRTS">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Heebo:wght@400;500;700;800;900&display=swap">
@@ -217,7 +217,7 @@ footer { padding-block: 34px 44px; display: flex; flex-wrap: wrap; justify-conte
 
 /* ---------- responsive ---------- */
 /* live offer vs expired offer: JS adds .expired to .doc when the special price ends (30.11.2026),
-   and .closed when the whole proposal ends (1.1.2027) */
+   and .closed when the whole proposal ends (14.1.2027) */
 .doc:not(.closed) .if-closed, .doc.closed .if-open { display: none !important; }
 .closed-note { margin: 18px 0 0; padding: 14px 18px; border-radius: 16px; background: rgba(255, 46, 126, .14); box-shadow: inset 0 0 0 1px rgba(255, 46, 126, .5); color: #ffd3e4; font-weight: 700; text-align: center; }
 .doc:not(.expired) .if-exp, .doc.expired .if-live { display: none !important; }
@@ -288,53 +288,31 @@ footer { padding-block: 34px 44px; display: flex; flex-wrap: wrap; justify-conte
 
     <section class="hero">
       <div class="hero-main">
-      <p class="eyebrow">הצעת מחיר לשיווק · סרטונים קצרים</p>
-      <h1><span class="neon">החולצות שלכם</span><span class="l2">בסרטונים שעוצרים גלילה, עם הבטחה לצפיות</span></h1>
-      <p class="lead">אימרי, בנינו את ההצעה הזאת בשביל VIP SHIRTS: רילס, טיקטוק ושורטס לחנות חולצות הכדורגל, עם כתוביות, תנועה ופתיח שבנוי לשלוש השניות הראשונות.</p>
+      <p class="eyebrow">הצעת מחיר</p>
+      <h1><span class="neon">סרטונים</span><span class="l2">לחנות VIP SHIRTS</span></h1>
+      <p class="lead">אימרי, ריכזנו כאן את המחירים לסרטונים לאינסטגרם, לטיקטוק וליוטיוב. אנחנו עורכים אותם עם כתוביות ותלת מימד, ומבטיחים לכם צפיות.</p>
       <div class="meta">
-        <span>הוכן עבור <b><bdi>VIP SHIRTS</bdi></b></span>
+        <span>הוכן עבור <b id="client"><bdi>VIP SHIRTS</bdi></b></span>
         <span>תאריך <b class="num">14.12.2026</b></span>
         <span class="if-open">הצעת המחיר בתוקף עד <b class="num">14.1.2027</b></span><span class="if-closed">הצעת המחיר הסתיימה ב־<b class="num">14.1.2027</b></span>
-        <span class="if-live">הנחת השבוע עד <b class="num">21.12.2026</b></span>
+        <span class="if-live">הנחה מיוחדת עד <b class="num">21.12.2026</b></span>
+        <span>20% הנחת חבר</span>
       </div>
+      <p class="closed-note if-open">כרגע אנחנו יכולים לקבל רק מעט עסקים לתוכנית, ונשארו מקומות בודדים. כדאי למהר.</p>
       </div>
       <aside class="pick" aria-label="ההמלצה שלנו">
         <p class="pick-k">ההמלצה שלנו בשבילכם</p>
         <div class="pick-name">BLAZE</div>
-        <div class="pick-sub">12 סרטונים ערוכים · מסגרת ממותגת · סאונד · תלת מימד מתקדם</div>
+        <div class="pick-sub">12 סרטונים ערוכים, עם מסגרת ממותגת, סאונד ותלת מימד מתקדם</div>
         <div class="pick-price"><s class="num">450 ₪</s><span><b class="num"><span class="if-live">324</span><span class="if-exp">360</span></b> ₪</span></div>
-        <span class="chip"><span class="if-live">20% הנחת חבר + 10% הנחת השבוע</span><span class="if-exp">20% הנחת חבר</span></span>
+        <span class="chip">כ־<span class="if-live">27</span><span class="if-exp">30</span> ₪ לסרטון</span>
         <div class="cd if-live" role="timer">
-          <p class="cd-k">הנחת השבוע נגמרת בעוד</p>
+          <p class="cd-k">ההנחה המיוחדת נגמרת בעוד</p>
           <div class="cd-row"><span><b data-u="d">00</b><small>ימים</small></span><span><b data-u="h">00</b><small>שעות</small></span><span><b data-u="m">00</b><small>דקות</small></span><span><b data-u="s">00</b><small>שניות</small></span></div>
           <p class="cd-end">עד 21.12.2026 בחצות</p>
         </div>
-        <p class="missed if-exp">הנחת השבוע הסתיימה. הנחת החבר עדיין שלך.</p>
+        <p class="missed if-exp">ההנחה המיוחדת הסתיימה. 20% הנחת החבר עדיין בתוקף.</p>
       </aside>
-    </section>
-
-    <section aria-labelledby="offer-h" style="padding-top:0">
-      <div class="vs" style="margin-top:0">
-        <div class="delta" dir="ltr">20%</div>
-        <p><b id="offer-h">הנחת חבר</b> על כל המסלולים.<span class="if-live"> ועוד <b>10% הנחה נוספת</b> למי שסוגר עד <b class="num">21.12.2026</b>.</span></p>
-      </div>
-      <p class="closed-note if-open">מספר העסקים שיכולים להיכנס כרגע לתוכנית מוגבל, ונותרו מקומות בודדים. כדאי למהר.</p>
-    </section>
-
-    <section aria-labelledby="views-h" style="padding-top:0">
-      <div class="final">
-        <h2 id="views-h"><span class="neon">הבטחה לצפיות</span></h2>
-        <p class="lead">אנחנו לא רק עורכים ושולחים. הסרטונים נבנים כדי שיראו אותם, ואנחנו מבטיחים לכם צפיות. את פרטי ההבטחה סוגרים יחד בכתב לפני שמתחילים.</p>
-      </div>
-    </section>
-
-    <section aria-labelledby="ideas-h" style="padding-top:0">
-      <div class="sec-head"><h2 id="ideas-h">רעיונות לסרטונים הראשונים</h2></div>
-      <ol class="steps">
-        <li><h3>החולצה בשלוש שניות</h3><p>חולצה מסתובבת בתלת מימד, והצופים צריכים לנחש את הקבוצה והעונה לפני שהשם נחשף.</p></li>
-        <li><h3>המלתחה לפני המשחק</h3><p>ארון בחדר הלבשה נפתח, ובכל תא מחכה חולצה אחרת. בסוף: איזו הייתם לוקחים?</p></li>
-        <li><h3>מהקופסה אל היציע</h3><p>החבילה נפתחת, החולצה נפרשת, והחדר הופך לאצטדיון.</p></li>
-      </ol>
     </section>
 
     <section aria-labelledby="incl-h" style="padding-top:0">
@@ -345,71 +323,149 @@ footer { padding-block: 34px 44px; display: flex; flex-wrap: wrap; justify-conte
       <div class="incl">
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>עריכה מלאה בפורמט אנכי 9:16</div>
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 12h5M7 15.5h9M15 12h2"/></svg>כתוביות בעברית</div>
-        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></svg>פתיח שבנוי לעצור גלילה</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></svg>פתיחה חזקה בשניות הראשונות</div>
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-5 3 10 3-7 2 2h3"/></svg>מעברים, זומים ותנועה</div>
-        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></svg>אלמנטים בתלת מימד</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></svg>אלמנטים בתלת מימד, ללא הגבלה</div>
       </div>
       <p class="incl-note">כל סרטון יוצא מוכן להעלאה לאינסטגרם, טיקטוק ויוטיוב שורטס.</p>
     </section>
 
     <section aria-labelledby="plans-h" style="padding-top:0">
       <div class="sec-head">
-        <p class="eyebrow">המסלולים</p>
-        <h2 id="plans-h">המחירים שלכם, אחרי ההנחה</h2>
+        <h2 id="plans-h">המסלולים</h2>
       </div>
+
       <div class="plans">
-        <article class="plan one">
-          <div class="plan-name"><span class="lat">ONE</span><small>סרטון בודד</small></div>
+        <!-- ONE -->
+        <article class="plan one" aria-labelledby="p-one">
+          <div class="plan-name"><span class="lat" id="p-one">ONE</span><small>סרטון בודד</small></div>
           <p class="plan-for">להכיר את הסגנון שלנו על סרטון אחד.</p>
           <div class="price">
             <div class="was">מחיר מחירון <s class="num">40 ₪</s></div>
             <div class="big"><span class="num"><span class="if-live">29</span><span class="if-exp">32</span></span><span class="cur">₪</span></div>
+            <div class="per">לסרטון אחד</div>
           </div>
-          <div class="chips"><span class="chip">חוסכים <span class="if-live">11</span><span class="if-exp">8</span> ₪</span></div>
-          <ul class="feat"><li class="base">כל מה שכלול בכל סרטון</li><li>סבב תיקונים אחד</li></ul>
+          <ul class="feat">
+            <li class="base">כל מה שכלול בכל סרטון</li>
+            <li>סבב תיקונים אחד</li>
+          </ul>
           <a class="btn btn-ghost" data-plan="ONE (סרטון בודד, 29 ₪)" data-plan-exp="ONE (סרטון בודד, 32 ₪)" href="#">הזמנת סרטון</a>
         </article>
-        <article class="plan flare">
-          <div class="plan-name"><span class="lat">FLARE</span><small>6 סרטונים</small></div>
+
+        <!-- FLARE -->
+        <article class="plan flare" aria-labelledby="p-flare">
+          <div class="plan-name"><span class="lat" id="p-flare">FLARE</span><small>6 סרטונים</small></div>
           <p class="plan-for">לסדרה קצרה או לקמפיין אחד.</p>
           <div class="price">
             <div class="was">מחיר מחירון <s class="num">220 ₪</s></div>
             <div class="big"><span class="num"><span class="if-live">158</span><span class="if-exp">176</span></span><span class="cur">₪</span></div>
+            <div class="per"><b class="num">כ־<span class="if-live">26</span><span class="if-exp">29</span> ₪</b> לסרטון</div>
           </div>
-          <div class="chips"><span class="chip">חוסכים <span class="if-live">62</span><span class="if-exp">44</span> ₪</span></div>
-          <ul class="feat"><li class="base">כל מה שכלול בכל סרטון</li><li>סגנון עריכה אחיד לכל הסדרה</li><li>סבב תיקונים לכל סרטון</li></ul>
+          <div class="chips"><span class="chip">חוסכים 16 ₪</span><span class="chip soft">במקום <span class="if-live">174</span><span class="if-exp">192</span> ₪ בסרטונים בודדים</span></div>
+          <ul class="feat">
+            <li class="base">כל מה שכלול בכל סרטון</li>
+            <li>סגנון עריכה אחיד לכל הסדרה</li>
+            <li>סבב תיקונים לכל סרטון</li>
+          </ul>
           <a class="btn btn-ghost" data-plan="FLARE (6 סרטונים, 158 ₪)" data-plan-exp="FLARE (6 סרטונים, 176 ₪)" href="#">בחירת FLARE</a>
         </article>
-        <article class="plan hero-plan">
+
+        <!-- BLAZE (recommended) -->
+        <article class="plan hero-plan" aria-labelledby="p-blaze">
           <span class="badge">המסלול המומלץ</span>
-          <div class="plan-name"><span class="lat">BLAZE</span><small>12 סרטונים</small></div>
-          <p class="plan-for">לחנות שרוצה נוכחות קבועה ומותג שנראה אותו דבר בכל סרטון.</p>
+          <div class="plan-name"><span class="lat" id="p-blaze">BLAZE</span><small>12 סרטונים</small></div>
+          <p class="plan-for">לעסק שמעלה סרטונים קבוע ורוצה שכולם ייראו אותו דבר.</p>
           <div class="price">
             <div class="was">מחיר מחירון <s class="num">450 ₪</s></div>
             <div class="big"><span class="num"><span class="if-live">324</span><span class="if-exp">360</span></span><span class="cur">₪</span></div>
+            <div class="per"><b class="num">כ־<span class="if-live">27</span><span class="if-exp">30</span> ₪</b> לסרטון</div>
           </div>
-          <div class="chips"><span class="chip">חוסכים <span class="if-live">126</span><span class="if-exp">90</span> ₪</span></div>
-          <ul class="feat"><li class="base">כל מה שכלול בכל סרטון</li><li>סגנון עריכה אחיד לכל הסדרה</li><li class="plus">מסגרת ממותגת קבועה בצבעים ובלוגו שלכם</li><li class="plus">סאונד ומוזיקת רקע מותאמים לכל סרטון</li><li class="plus">תלת מימד ברמה מתקדמת בכל סרטון</li><li class="plus">5 סבבי תיקונים לכל סרטון</li></ul>
+          <div class="chips"><span class="chip">חוסכים <span class="if-live">126</span><span class="if-exp">90</span> ₪ מהמחירון</span></div>
+          <ul class="feat">
+            <li class="base">כל מה שכלול בכל סרטון</li>
+            <li>סגנון עריכה אחיד לכל הסדרה</li>
+            <li class="plus">מסגרת ממותגת קבועה בצבעים ובלוגו שלכם</li>
+            <li class="plus">סאונד ומוזיקת רקע מותאמים לכל סרטון</li>
+            <li class="plus">תלת מימד ברמה מתקדמת בכל סרטון</li>
+            <li class="plus">5 סבבי תיקונים לכל סרטון</li>
+          </ul>
           <a class="btn btn-primary" data-plan="BLAZE (12 סרטונים, 324 ₪)" data-plan-exp="BLAZE (12 סרטונים, 360 ₪)" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>אני רוצה את BLAZE</a>
-          <p class="valid if-live">הנחת השבוע נגמרת בעוד <b class="num" data-cd-inline>—</b></p>
+          <p class="valid if-live">ההנחה המיוחדת נגמרת בעוד <b class="num" data-cd-inline>—</b></p>
+          <p class="missed if-exp">ההנחה המיוחדת הסתיימה. המחיר עם הנחת חבר: 360 ₪</p>
         </article>
       </div>
 
-      <div class="monthly">
+      <div class="vs">
+        <div class="delta" dir="ltr"><span class="if-live">+166 ₪</span><span class="if-exp">+184 ₪</span></div>
+        <p>זה ההפרש בין <b>FLARE</b> ל־<b>BLAZE</b>. בשבילו מקבלים <b>עוד 6 סרטונים</b>, <b>מסגרת ממותגת</b>, <b>סאונד מותאם</b>, <b>תלת מימד ברמה מתקדמת</b> ו־<b>5 סבבי תיקונים</b> לכל סרטון.</p>
+      </div>
+
+      <!-- NONSTOP -->
+      <div class="monthly" aria-labelledby="p-nonstop">
         <div>
-          <p class="eyebrow">למי שמעלה תוכן כל שבוע</p>
-          <h3>NONSTOP<small>מסלול חודשי שוטף</small></h3>
+          <p class="eyebrow">למי שמעלה סרטונים כל שבוע</p>
+          <h3 id="p-nonstop">NONSTOP<small>מסלול חודשי שוטף</small></h3>
           <div class="price">
             <div class="was">מחיר מחירון <s class="num">400 ₪</s></div>
             <div class="big"><span class="num"><span class="if-live">288</span><span class="if-exp">320</span></span><span class="cur">₪</span><span style="color:var(--muted);font-size:18px;margin-inline-start:4px">לחודש הראשון</span></div>
+            <div class="per"><b class="num">20</b> סרטונים בחודש, <b class="num">כ־<span class="if-live">14</span><span class="if-exp">16</span> ₪</b> לסרטון</div>
           </div>
-          <div class="chips"><span class="chip">חוסכים <span class="if-live">112</span><span class="if-exp">80</span> ₪</span></div>
-          <p class="mental">20 סרטונים בחודש. ההנחה על החודש הראשון, ומהחודש השני 400 ₪.</p>
+          <div class="chips" style="margin-top:14px"><span class="chip">חוסכים <span class="if-live">112</span><span class="if-exp">80</span> ₪ בחודש הראשון</span></div>
+          <p class="mental">מהחודש השני המחיר 400 ₪ בחודש, 20 ₪ לסרטון. זה פחות מ־14 ₪ ליום.</p>
         </div>
         <div>
-          <ul class="feat"><li class="base">כל מה שיש ב־BLAZE</li><li class="plus">עדיפות בתור העריכה</li><li class="plus">שיחת תכנון קצרה בתחילת כל חודש</li></ul>
-          <a class="btn btn-primary" style="width:100%" data-plan="NONSTOP (מסלול חודשי, 20 סרטונים, חודש ראשון, 288 ₪)" data-plan-exp="NONSTOP (מסלול חודשי, 20 סרטונים, חודש ראשון, 320 ₪)" href="#">אני רוצה מסלול חודשי</a>
+          <ul class="feat">
+            <li class="base">כל מה שיש ב־BLAZE</li>
+            <li class="plus">תלת מימד ברמה מתקדמת ו־5 סבבי תיקונים לכל סרטון</li>
+            <li class="plus">עדיפות בתור העריכה</li>
+            <li class="plus">שיחת תכנון קצרה בתחילת כל חודש</li>
+            <li class="plus">מחיר קבוע לסרטון</li>
+          </ul>
+          <a class="btn btn-primary" style="width:100%" data-plan="NONSTOP (מסלול חודשי, 20 סרטונים, 288 ₪ בחודש הראשון)" data-plan-exp="NONSTOP (מסלול חודשי, 20 סרטונים, 320 ₪ בחודש הראשון)" href="#">אני רוצה מסלול חודשי</a>
+          <p class="custom">צריכים יותר מ־20 סרטונים בחודש? נבנה לכם מסלול לפי הכמות, סביב 20 ₪ לסרטון.</p>
         </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="bars-h">
+      <div class="sec-head">
+        <h2 id="bars-h">כמה עולה כל סרטון</h2>
+        <p class="lead">המחיר לסרטון אחד בכל מסלול.</p>
+      </div>
+      <div class="bars" role="list">
+        <div class="bar if-live" role="listitem"><div class="lbl">ONE<small>סרטון בודד</small></div><div class="track"><div class="fill" style="width:100%"><span class="num">29<small> ₪</small></span></div></div></div>
+        <div class="bar if-live" role="listitem"><div class="lbl">FLARE<small>6 סרטונים</small></div><div class="track"><div class="fill" style="width:90.8%"><span class="num"><small>כ־</small>26<small> ₪</small></span></div><span class="off" dir="ltr">−9%</span></div></div>
+        <div class="bar rec if-live" role="listitem"><div class="lbl">BLAZE<small>12 סרטונים</small></div><div class="track"><div class="fill" style="width:93.1%"><span class="num"><small>כ־</small>27<small> ₪</small></span></div><span class="off" dir="ltr">−7%</span></div></div>
+        <div class="bar mon if-live" role="listitem"><div class="lbl">NONSTOP<small>חודש ראשון</small></div><div class="track"><div class="fill" style="width:49.7%"><span class="num"><small>כ־</small>14<small> ₪</small></span></div><span class="off" dir="ltr">−50%</span></div></div>
+        <div class="bar if-exp" role="listitem"><div class="lbl">ONE<small>סרטון בודד</small></div><div class="track"><div class="fill" style="width:100%"><span class="num">32<small> ₪</small></span></div></div></div>
+        <div class="bar if-exp" role="listitem"><div class="lbl">FLARE<small>6 סרטונים</small></div><div class="track"><div class="fill" style="width:91.7%"><span class="num"><small>כ־</small>29<small> ₪</small></span></div><span class="off" dir="ltr">−8%</span></div></div>
+        <div class="bar rec if-exp" role="listitem"><div class="lbl">BLAZE<small>12 סרטונים</small></div><div class="track"><div class="fill" style="width:93.8%"><span class="num"><small>כ־</small>30<small> ₪</small></span></div><span class="off" dir="ltr">−6%</span></div></div>
+        <div class="bar mon if-exp" role="listitem"><div class="lbl">NONSTOP<small>חודש ראשון</small></div><div class="track"><div class="fill" style="width:50%"><span class="num"><small>כ־</small>16<small> ₪</small></span></div><span class="off" dir="ltr">−50%</span></div></div>
+      </div>
+      <p class="bars-note">החיסכון הוא לעומת קנייה של סרטונים בודדים ב־<span class="if-live">29</span><span class="if-exp">32</span> ₪.</p>
+    </section>
+
+    <section aria-labelledby="tbl-h" style="padding-top:0">
+      <div class="sec-head"><h2 id="tbl-h">השוואה מלאה</h2></div>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col"><span class="sr">מה כלול</span></th><th scope="col">ONE<small>סרטון בודד</small></th><th scope="col">FLARE<small>6 סרטונים</small></th><th scope="col" class="rec">BLAZE<small>12 סרטונים</small></th><th scope="col">NONSTOP<small>20 בחודש</small></th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">מחיר</th><td class="money"><span class="if-live">29</span><span class="if-exp">32</span> ₪</td><td class="money"><span class="if-live">158</span><span class="if-exp">176</span> ₪</td><td class="money rec"><span class="if-live">324</span><span class="if-exp">360</span> ₪</td><td class="money wrap"><span class="if-live">288</span><span class="if-exp">320</span> ₪ בחודש הראשון</td></tr>
+            <tr><th scope="row">מחיר לסרטון</th><td class="money"><span class="if-live">29</span><span class="if-exp">32</span> ₪</td><td class="money">כ־<span class="if-live">26</span><span class="if-exp">29</span> ₪</td><td class="money rec">כ־<span class="if-live">27</span><span class="if-exp">30</span> ₪</td><td class="money">כ־<span class="if-live">14</span><span class="if-exp">16</span> ₪</td></tr>
+            <tr><th scope="row">חיסכון לעומת סרטונים בודדים</th><td><span class="n">—</span></td><td class="money save">16 ₪</td><td class="money save rec">24 ₪</td><td class="money save wrap"><span class="if-live">292</span><span class="if-exp">320</span> ₪ בחודש הראשון</td></tr>
+            <tr><th scope="row">כתוביות, תנועה ופתיחה</th><td><span class="y">✓</span></td><td><span class="y">✓</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+            <tr><th scope="row">סגנון אחיד לכל הסדרה</th><td><span class="n">—</span></td><td><span class="y">✓</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+            <tr><th scope="row">מסגרת ממותגת קבועה</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+            <tr><th scope="row">סאונד ומוזיקת רקע מותאמים</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+            <tr><th scope="row">אלמנטים בתלת מימד</th><td>ללא הגבלה</td><td>ללא הגבלה</td><td class="rec"><span class="y">רמה מתקדמת</span></td><td><span class="y">רמה מתקדמת</span></td></tr>
+            <tr><th scope="row">סבבי תיקונים לכל סרטון</th><td>1</td><td>1</td><td class="rec"><span class="y">5</span></td><td><span class="y">5</span></td></tr>
+            <tr><th scope="row">עדיפות בתור העריכה</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="n">—</span></td><td><span class="y">✓</span></td></tr>
+            <tr><th scope="row">שיחת תכנון חודשית</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td class="rec"><span class="n">—</span></td><td><span class="y">✓</span></td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -417,29 +473,41 @@ footer { padding-block: 34px 44px; display: flex; flex-wrap: wrap; justify-conte
       <div class="sec-head"><h2 id="steps-h">איך מתחילים</h2></div>
       <ol class="steps">
         <li><h3>בוחרים מסלול</h3><p>שולחים לנו הודעה עם שם המסלול, ונתאם את לוח הזמנים.</p></li>
-        <li><h3>שולחים חומרים</h3><p>צילומים של החולצות, הלוגו והצבעים, ואילו קבוצות חשוב לדחוף עכשיו.</p></li>
-        <li><h3>מקבלים סרטונים מוכנים</h3><p>ערוכים, עם כתוביות וסאונד, מוכנים להעלאה.</p></li>
+        <li><h3>שולחים חומרים</h3><p>הצילומים הגולמיים, הלוגו והצבעים, ומה חשוב לכם שיופיע בכל סרטון.</p></li>
+        <li><h3>מקבלים סרטונים מוכנים</h3><p>ערוכים, עם כתוביות וסאונד, מוכנים להעלאה. משהו לא יושב? יש סבב תיקונים.</p></li>
       </ol>
+    </section>
+
+    <section aria-labelledby="faq-h" style="padding-top:0">
+      <div class="sec-head"><h2 id="faq-h">שאלות נפוצות</h2></div>
+      <div class="faq">
+        <details open><summary>מה זה הבטחה לצפיות?</summary><p>אנחנו מבטיחים צפיות לסרטונים. כמה צפיות ובאיזו תקופה סוגרים ביחד, בכתב, לפני שמתחילים.</p></details>
+        <details open><summary>אפשר להתחיל קטן ולשדרג אחר כך?</summary><p>כן. התחלתם ב־FLARE ורוצים לעבור ל־BLAZE? תוך 30 יום מהרכישה משלמים רק את ההפרש, <span class="if-live">166 ₪</span><span class="if-exp">184 ₪</span>, ומקבלים את כל מה ש־BLAZE כולל.</p></details>
+        <details><summary>מה אם סרטון לא יוצא כמו שרציתם?</summary><p>לכל סרטון יש סבב תיקונים, וב־BLAZE וב־NONSTOP חמישה סבבים לכל סרטון. אנחנו מתקנים עד שהסרטון מוכן להעלאה.</p></details>
+        <details><summary>מה ההבדל בין BLAZE לבין המסלול החודשי?</summary><p>BLAZE היא חבילה חד־פעמית של 12 סרטונים. NONSTOP מתאים לעסק שמעלה תוכן כל שבוע: 20 סרטונים בכל חודש, במחיר הנמוך ביותר לסרטון, עם עדיפות בתור ושיחת תכנון.</p></details>
+        <details><summary>מה הכוונה במסגרת ממותגת?</summary><p>מסגרת קבועה בצבעים ובלוגו של העסק שלכם, שמופיעה בכל הסרטונים. כך כל סרטון בפיד מזוהה איתכם מהשנייה הראשונה.</p></details>
+      </div>
     </section>
 
     <section aria-labelledby="cta-h" style="padding-top:8px">
       <div class="final">
-        <h2 id="cta-h"><span class="neon">נשארו מקומות בודדים</span></h2>
-        <p class="lead">מספר העסקים בתוכנית מוגבל. שלחו הודעה ונשמור ל־VIP SHIRTS מקום.</p>
+        <h2 id="cta-h"><span class="neon">12 סרטונים ב־<span class="if-live">324</span><span class="if-exp">360</span></span> <span class="cta-cur">₪</span></h2>
+        <p class="lead">BLAZE הוא המסלול שאנחנו ממליצים לכם. נשארו מקומות בודדים בתוכנית, אז שלחו לנו הודעה ונשמור לכם אחד.</p>
         <div class="actions">
-          <a class="btn btn-primary" data-plan="BLAZE (12 סרטונים, 324 ₪)" data-plan-exp="BLAZE (12 סרטונים, 360 ₪)" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>שומרים לי מקום</a>
+          <a class="btn btn-primary" data-plan="BLAZE (12 סרטונים, 324 ₪)" data-plan-exp="BLAZE (12 סרטונים, 360 ₪)" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>מתחילים עם BLAZE</a>
           <a class="btn btn-ghost" data-plan="" href="#">יש לי שאלה</a>
         </div>
         <div class="cd if-live" role="timer">
-          <p class="cd-k">הנחת השבוע נגמרת בעוד</p>
+          <p class="cd-k">ההנחה המיוחדת (324 ₪ במקום 450 ₪) נגמרת בעוד</p>
           <div class="cd-row"><span><b data-u="d">00</b><small>ימים</small></span><span><b data-u="h">00</b><small>שעות</small></span><span><b data-u="m">00</b><small>דקות</small></span><span><b data-u="s">00</b><small>שניות</small></span></div>
           <p class="cd-end">עד 21.12.2026 בחצות</p>
         </div>
+        <p class="missed if-exp">ההנחה המיוחדת הסתיימה ב־21.12.2026. המחיר עם הנחת חבר: 360 ₪.</p>
       </div>
     </section>
 
     <footer>
-      <span><b class="lat" style="color:var(--ink);letter-spacing:.08em">SPARK</b> · סטודיו לווידאו ואתרים</span>
+      <span><b class="lat" style="color:var(--ink);letter-spacing:.08em">SPARK</b>, סטודיו לווידאו ואתרים</span>
       <span>המחירים בשקלים. © 2026</span>
     </footer>
   </div>
@@ -447,7 +515,7 @@ footer { padding-block: 34px 44px; display: flex; flex-wrap: wrap; justify-conte
 
 <script>
 var WA_PHONE = "972792015879";
-// The one-week offer (extra 10%) ends at midnight (Israel time) on 21.12.2026; after that only the 20% friend discount shows.
+// The extra one-week discount ends at midnight (Israel time) on 21.12.2026; after that only the 20% friend discount shows.
 var DEADLINE = new Date("2026-12-21T23:59:59+02:00").getTime();
 // The whole price proposal is valid until 14.1.2027; after that a notice asks for an updated quote.
 var VALID_UNTIL = new Date("2027-01-14T23:59:59+02:00").getTime();
@@ -458,7 +526,7 @@ var VALID_UNTIL = new Date("2027-01-14T23:59:59+02:00").getTime();
     if (doc.classList.contains("closed")) return;
     document.querySelectorAll("a[data-plan]").forEach(function (a) {
       var plan = (expired && a.getAttribute("data-plan-exp")) || a.getAttribute("data-plan");
-      var text = plan ? "היי, כאן אימרי מ-VIP SHIRTS. קיבלתי את הצעת המחיר ואני רוצה להתקדם עם מסלול " + plan : "היי, כאן אימרי מ-VIP SHIRTS. קיבלתי את הצעת המחיר ויש לי שאלה";
+      var text = plan ? "היי, קיבלתי את הצעת המחיר ואני רוצה להתקדם עם מסלול " + plan : "היי, קיבלתי את הצעת המחיר ויש לי שאלה";
       a.href = base + "?text=" + encodeURIComponent(text);
       a.target = "_blank";
       a.rel = "noopener";
@@ -478,7 +546,7 @@ var VALID_UNTIL = new Date("2027-01-14T23:59:59+02:00").getTime();
     var s = Math.floor(left / 1000), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
     var v = { d: String(d), h: pad(h), m: pad(m), s: pad(sec) };
     document.querySelectorAll("[data-u]").forEach(function (el) { el.textContent = v[el.getAttribute("data-u")]; });
-    document.querySelectorAll("[data-cd-inline]").forEach(function (el) { el.textContent = d + " ימים · " + v.h + ":" + v.m + ":" + v.s; });
+    document.querySelectorAll("[data-cd-inline]").forEach(function (el) { el.textContent = d + " ימים ו־" + v.h + ":" + v.m + ":" + v.s; });
   }
   function closeCheck() {
     if (Date.now() > VALID_UNTIL) {
