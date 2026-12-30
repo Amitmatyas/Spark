@@ -31,5 +31,9 @@
 !/public/assets/icon-512.png
 !/public/assets/spark-mark.png
 !/public/assets/spark-logo-3d.png
+!/public/assets/landing.css
+!/public/assets/landing.js
+!/public/assets/landing-3d.js
+!/public/assets/vendor/
 
 .DS_Store
