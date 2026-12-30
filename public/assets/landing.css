@@ -111,6 +111,10 @@ textarea{height:auto;min-height:50px;padding:10px 0;resize:none;line-height:1.5;
 .sent{display:grid;gap:16px;justify-items:start}.sent h3{font-size:28px;font-weight:300}.sent h3:focus{outline:0}
 .wa-fab{position:fixed;left:max(20px,env(safe-area-inset-left,0px));bottom:max(20px,env(safe-area-inset-bottom,0px));z-index:25;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#7326D4;box-shadow:0 6px 24px #0B011833;transition:opacity .3s,transform .3s}
 .wa-fab svg{width:28px;height:28px;fill:currentColor}.at-form .wa-fab{opacity:0;transform:scale(.6);pointer-events:none}
+/* plan comparison in the questions */
+.cmp{overflow-x:auto;margin-bottom:22px}.cmp table{width:100%;min-width:500px;border-collapse:collapse;font-size:14px}.cmp th,.cmp td{padding:10px 8px;text-align:center;border-bottom:1px solid var(--line);font-weight:300}
+.cmp th:first-child{text-align:start;color:var(--muted)}.cmp thead th,.cmp .money{font-weight:500}.cmp thead small{display:block;font-weight:300;color:var(--muted)}.cmp .rec{background:#7326D41A}.cmp .n{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 /* no 3D (animations stopped, no WebGL, no JavaScript): an ordinary page with a still picture of the mark */
 body:not(.fly) .nav{background:#EFE7FB}
 body:not(.fly) .spot:not(.last){background:url(spark-logo-3d.png) center/contain no-repeat}
